@@ -414,28 +414,28 @@ $inisialPetugas = strtoupper(mb_substr($namaPetugas, 0, 1));
 
               <li class="nav-item">
                 <a href="./?page=penukaran" class="nav-link">
-                  <i class="nav-icon bi bi-gift"></i>
+                  <i class="nav-icon bi bi-gift-fill"></i>
                   <p>Penukaran Hadiah</p>
                 </a>
               </li>
 
               <li class="nav-item">
                 <a href="./?page=riwayat_transaksi" class="nav-link">
-                  <i class="nav-icon bi bi-file-earmark"></i>
+                  <i class="nav-icon bi bi-clock-history"></i>
                   <p>Riwayat Transaksi</p>
                 </a>
               </li>
 
               <li class="nav-item">
                 <a href="./?page=transaksi" class="nav-link">
-                  <i class="nav-icon bi bi-file-earmark"></i>
+                  <i class="nav-icon bi bi-cart-check"></i>
                   <p>Transaksi</p>
                 </a>
               </li>
 
               <li class="nav-item">
                 <a href="./?page=riwayat_penukaran" class="nav-link">
-                  <i class="nav-icon bi bi-clock-history"></i>
+                  <i class="nav-icon bi bi-gift"></i>
                   <p>Riwayat Penukaran</p>
                 </a>
               </li>
