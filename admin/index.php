@@ -424,7 +424,7 @@ $inisialAdmin = strtoupper(mb_substr($namaAdmin, 0, 1));
               </li>
               <li class="nav-item">
                 <a href="./?page=data-hadiah" class="nav-link">
-                  <i class="nav-icon bi bi-file-earmark"></i>
+                  <i class="nav-icon bi  bi-gift"></i>
                   <p>Data Hadiah</p>
                 </a>
               </li>
