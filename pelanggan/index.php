@@ -414,28 +414,28 @@ $inisialPelanggan = strtoupper(mb_substr($namaPelanggan, 0, 1));
 
               <li class="nav-item">
                 <a href="./?page=hadiah" class="nav-link">
-                  <i class="nav-icon bi bi-people"></i>
+                  <i class="nav-icon bi bi-gift"></i>
                   <p>Hadiah</p>
                 </a>
               </li>
 
               <li class="nav-item">
                 <a href="./?page=stempel" class="nav-link">
-                  <i class="nav-icon bi bi-file-earmark"></i>
+                  <i class="nav-icon bi bi-bookmark-check"></i>
                   <p>Data Stampel</p>
                 </a>
               </li>
 
               <li class="nav-item">
                 <a href="./?page=riwayat_transaksi" class="nav-link">
-                  <i class="nav-icon bi bi-file-earmark"></i>
+                  <i class="nav-icon bi bi-clock-history"></i>
                   <p>Riwayat Transaksi</p>
                 </a>
               </li>
 
               <li class="nav-item">
                 <a href="./?page=riwayat_penukaran" class="nav-link">
-                  <i class="nav-icon bi bi-file-earmark"></i>
+                  <i class="nav-icon bi bi-arrow-repeat"></i>
                   <p>Riwayat Penukaran</p>
                 </a>
               </li>
